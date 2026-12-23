@@ -2030,6 +2030,25 @@ section {
 
     <!-- القسم الثالث: موشن مع AI -->
     <div>
+      <div class="flex items-center justify-between gap-4 mb-4">
+        <div class="text-right">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="h-[2px] w-8 bg-secondary"></span>
+            <span class="text-secondary font-bold text-xs tracking-widest">03</span>
+          </div>
+          <h3 class="text-2xl md:text-3xl font-black text-white">موشن مع AI</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="scrollVideoRow('motion-scroll', -1)" aria-label="السابق"
+            class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-secondary hover:bg-secondary hover:text-primary transition-all">
+            <span class="material-symbols-outlined text-xl">arrow_forward</span>
+          </button>
+          <button type="button" onclick="scrollVideoRow('motion-scroll', 1)" aria-label="التالي"
+            class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-secondary hover:bg-secondary hover:text-primary transition-all">
+            <span class="material-symbols-outlined text-xl">arrow_back</span>
+          </button>
+        </div>
+      </div>
      <div class="portfolio-scroll flex gap-4 overflow-x-auto snap-x snap-mandatory cursor-grab select-none pb-2" id="motion-scroll">
         <div class="glass-card rounded-[2rem] overflow-hidden shrink-0 snap-start w-[220px] sm:w-[260px]">
           <div class="relative aspect-[9/16] bg-black">
